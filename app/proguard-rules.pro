@@ -1,0 +1,2 @@
+-keep class * extends android.webkit.WebViewClient { *; }
+-keepattributes *Annotation*

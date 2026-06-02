@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/nav_back"    android:title="Kembali"  android:icon="@drawable/ic_back"/>
+    <item android:id="@+id/nav_home"    android:title="Home"     android:icon="@drawable/ic_home"/>
+    <item android:id="@+id/nav_reload"  android:title="Reload"   android:icon="@drawable/ic_reload"/>
+    <item android:id="@+id/nav_forward" android:title="Maju"     android:icon="@drawable/ic_forward"/>
+    <item android:id="@+id/nav_share"   android:title="Share"    android:icon="@drawable/ic_share"/>
+</menu>
